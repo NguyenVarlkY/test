@@ -1,0 +1,23 @@
+node_modules
+.next
+dist
+build
+coverage
+target
+out
+logs
+*.log
+*.lock
+.git
+.vscode
+.idea
+
+# frontend
+frontend/node_modules
+frontend/.next
+frontend/dist
+
+# backend
+backend/target
+backend/build
+backend/.mvn

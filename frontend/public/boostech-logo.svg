@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="220" height="60" viewBox="0 0 220 60" fill="none">
+  <rect x="2" y="2" width="56" height="56" rx="14" fill="#0EA5E9"/>
+  <path d="M18 18h24v8H26v6h14v8H26v12h-8V18Z" fill="white"/>
+  <path d="M44 18h-8v34h8V18Z" fill="white" opacity="0.85"/>
+  <text x="72" y="38" font-family="ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial" font-size="26" font-weight="700" fill="#0F172A">
+    BOOSTECH
+  </text>
+</svg>
+

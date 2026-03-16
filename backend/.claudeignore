@@ -1,0 +1,30 @@
+# Java
+target/
+*.jar
+*.class
+
+# Node
+node_modules/
+.next/
+dist/
+
+# logs
+*.log
+
+# env
+.env*
+!.env.example
+
+# cache
+.cache/
+coverage/
+
+# binary
+*.png
+*.jpg
+*.mp4
+*.zip
+
+# IDE
+.vscode/
+.idea/
